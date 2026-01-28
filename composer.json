@@ -1,0 +1,30 @@
+{
+    "name": "metasanjaya/bri-api",
+    "description": "Laravel package for BRI API integration",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.0",
+        "ext-openssl": "*",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9"
+    },
+    "authors": [
+        {
+            "name": "Meta Sanjaya",
+            "email": "metasanjaya@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "MetaSanjaya\\BriApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    }
+}

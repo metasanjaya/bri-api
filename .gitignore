@@ -1,0 +1,13 @@
+vendor/
+.DS_Store
+.env
+.env.local
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.phpunit.result.cache
+composer.lock
+node_modules/
+bin/
